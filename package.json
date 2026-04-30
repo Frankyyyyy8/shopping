@@ -8,7 +8,7 @@
     "advice": "nodemon advice.js",
     "suggest": "nodemon suggest.js",
     "compute": "node compute.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "cap": "nodemon cap.js"
   },
   "author": "\"FRANK\"",
   "license": "MIT",

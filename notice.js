@@ -8,6 +8,6 @@ Frontend Development
 
 API REQUEST:
    - Design > Traditional API | Rest API | GraphQL API
-   - Method > GET | POST  (PATCH | PUT | DELETE) 
+   - Method > GET | POST                 
    - Structure > header | body
 */
